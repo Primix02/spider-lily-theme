@@ -2,11 +2,11 @@
   {
     "name": "Purple Spider Lily",
     "description": "Tema nero OLED e viola con gigli ragno",
-    "preview": "https://catbox.moe",
-    "main": "user.css",
-    "readme": "README.md",
-    "usercss": "https://githubusercontent.com",
-    "schemes": "https://githubusercontent.com",
-    "include": []
+    "preview": "https://files.catbox.moe/23jsd7.jpg",
+    "usercss": "https://raw.githubusercontent.com/Primix02/spider-lily-theme/main/user.css",
+    "schemes": "https://raw.githubusercontent.com/Primix02/spider-lily-theme/main/color.ini",
+    "include": [],
+    "authors": [{ "name": "Primix02", "url": "https://github.com/Primix02" }],
+    "tags": ["dark", "purple", "oled"]
   }
 ]
