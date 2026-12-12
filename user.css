@@ -34,3 +34,15 @@ body {
 .main-yourLibraryX-libraryContainer {
   background: transparent !important;
 }
+/* riquadri canzoni, card, playlist: 75% trasparenti */
+.main-card-card,
+.main-trackList-trackListRow,
+.main-shelf-shelf,
+.main-entityHeader-background,
+.main-actionBar-ActionBarRow,
+.main-trackList-trackListHeader,
+.main-yourLibraryX-listItem,
+.main-yourLibraryX-libraryItemContainer {
+  background-color: rgba(18, 11, 27, 0.25) !important; /* il viola scuro della tua card */
+  backdrop-filter: blur(4px);
+}
