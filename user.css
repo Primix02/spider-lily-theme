@@ -1,6 +1,36 @@
+:root {
+  /* regola la trasparenza dei pannelli: 0 = vedi tutto lo sfondo, 1 = nero pieno */
+  --panel-alpha: 0.55;
+}
+
 body {
-  background-image: url("https://files.catbox.moe/23jsd7.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background-image: url("https://files.catbox.moe/23jsd7.jpg") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+/* contenitori principali: tolgono il nero pieno */
+.Root__top-container {
+  background: transparent !important;
+}
+
+/* pannelli semi-trasparenti, così i testi restano leggibili */
+.Root__main-view,
+.Root__nav-bar,
+.Root__right-sidebar,
+.main-view-container,
+.main-topBar-background,
+.main-entityHeader-background,
+.main-nowPlayingBar-nowPlayingBar,
+.Root__now-playing-bar {
+  background-color: rgba(0, 0, 0, var(--panel-alpha)) !important;
+}
+
+/* sezioni interne che coprirebbero lo sfondo */
+.main-home-content,
+.main-view-container__scroll-node-child,
+.main-yourLibraryX-libraryContainer {
+  background: transparent !important;
 }
